@@ -5,7 +5,7 @@ import streamlit as st
 db_config = {
     'host': 'localhost',
     'user': 'root',           # Set as needed
-    'password': 'sri@6',
+    'password': 'enter your password to workbench',
     'database': 'MovieTicketDB'
 }
 
